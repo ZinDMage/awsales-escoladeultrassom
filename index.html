@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Awsales & Escola de Ultrassom — Proposta Comercial</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap');
+  :root{--brand:#0A7AFF;--brand-light:#3D9AFF;--dark:#07070D;--cream:#FDFBF7;--ink:#111827;--ink-2:#1F2937;--ink-3:#374151;--ink-muted:#6B7280;--ink-light:#9CA3AF;--gold:#C9A84C;--gold-light:#D4B968;--white:#FFFFFF;--green:#00C48C;--green-bg:rgba(0,196,140,.06);--red:#FF3B5C;--border:#E5E7EB;--border-light:#F3F4F6;--radius:16px;--radius-sm:12px;--radius-xs:8px;--shadow-md:0 4px 16px rgba(0,0,0,.08)}
+  *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Inter',-apple-system,sans-serif;color:var(--ink-3);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  [contenteditable="true"]{outline:none;border-radius:4px;transition:box-shadow .2s;cursor:text}[contenteditable="true"]:hover{box-shadow:0 0 0 2px rgba(10,122,255,.12)}[contenteditable="true"]:focus{box-shadow:0 0 0 2px var(--brand);background:rgba(10,122,255,.02)}
+  .hero{background:linear-gradient(160deg,#07070D 0%,#0E1028 40%,#0A0A1A 100%);color:var(--white);padding:72px 24px 64px;position:relative;overflow:hidden;min-height:90vh;display:flex;align-items:center;justify-content:center}.hero::before{content:'';position:absolute;top:-30%;right:-15%;width:700px;height:700px;background:radial-gradient(circle,rgba(10,122,255,.1) 0%,transparent 65%);pointer-events:none}.hero::after{content:'';position:absolute;bottom:-20%;left:-10%;width:500px;height:500px;background:radial-gradient(circle,rgba(0,196,140,.06) 0%,transparent 65%);pointer-events:none}.hero-inner{max-width:780px;width:100%;position:relative;z-index:1}.hero-confidential{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:40px;font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:28px}.hero-confidential-dot{width:5px;height:5px;background:var(--gold);border-radius:50%;animation:pulse 2s infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}.hero-logo{font-size:18px;font-weight:700;color:rgba(255,255,255,.85);margin-bottom:48px}.hero-logo span{color:var(--brand)}.hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(34px,7vw,60px);font-weight:800;line-height:1.06;letter-spacing:-2px;margin-bottom:20px}.hero h1 em{font-style:italic;color:var(--gold-light)}.hero-sub{font-size:clamp(14px,2.2vw,17px);color:rgba(255,255,255,.42);max-width:540px;line-height:1.75}.hero-meta{margin-top:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding-top:28px;border-top:1px solid rgba(255,255,255,.07)}.hero-meta-item{display:flex;flex-direction:column;gap:4px}.hero-meta-label{font-size:10px;text-transform:uppercase;letter-spacing:1.8px;color:rgba(255,255,255,.25);font-weight:600}.hero-meta-value{font-size:13px;color:rgba(255,255,255,.7);font-weight:500}
+  .section{padding:80px 24px}.section-alt{background:var(--cream)}.inner{max-width:780px;margin:0 auto}.section-tag{display:inline-flex;align-items:center;gap:10px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:2.5px;color:var(--brand);margin-bottom:16px}.section-tag::before{content:'';width:24px;height:1px;background:currentColor}.section-tag.gold{color:var(--gold)}.section-tag.green{color:var(--green)}.section-tag.red{color:var(--red)}.section h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(26px,5.5vw,46px);font-weight:800;color:var(--ink);letter-spacing:-1.2px;line-height:1.12;margin-bottom:16px}.section h2 em{font-style:italic}.section-desc{font-size:clamp(14px,1.8vw,16px);color:var(--ink-muted);max-width:560px;line-height:1.8;margin-bottom:48px}
+  /* Leakage */
+  .leakage-items{display:grid;gap:16px}.leakage-item{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);overflow:hidden;transition:box-shadow .25s}.leakage-item:hover{box-shadow:var(--shadow-md)}.leak-problem{display:flex;gap:20px;padding:24px;border-left:3px solid rgba(255,59,92,.3)}.leak-left{display:flex;flex-direction:column;align-items:center;gap:6px;flex-shrink:0;min-width:52px}.leak-icon{width:28px;height:28px;border-radius:8px;background:rgba(255,59,92,.08);color:var(--red);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800}.leak-tag{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:2px 7px;border-radius:4px;background:rgba(255,59,92,.08);color:var(--red);text-align:center}.leak-body h4{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:6px}.leak-scenario{font-size:13.5px;color:var(--ink-muted);line-height:1.65;margin-bottom:8px}.leak-impact{font-size:12.5px;color:var(--red);font-weight:600;line-height:1.5;padding:8px 12px;background:rgba(255,59,92,.04);border-radius:6px;border-left:2px solid rgba(255,59,92,.3)}.leak-resolve{display:flex;gap:14px;padding:16px 24px;background:rgba(0,196,140,.04);border-top:1px solid rgba(0,196,140,.1);align-items:flex-start}.leak-resolve-icon{width:24px;height:24px;border-radius:6px;background:rgba(0,196,140,.12);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;margin-top:1px}.leak-resolve-body strong{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--green);display:block;margin-bottom:3px}.leak-resolve-body p{font-size:13px;color:var(--ink-muted);line-height:1.6}
+  /* Pillars */
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.pillar{padding:32px 24px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);transition:box-shadow .25s,transform .25s}.pillar:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}.pillar-num{font-size:32px;font-weight:800;color:var(--brand);opacity:.3;font-family:'Playfair Display',serif;margin-bottom:16px}.pillar h3{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:4px}.pillar-sub{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:1.5px;color:var(--ink-light);margin-bottom:12px}.pillar p{font-size:13.5px;color:var(--ink-muted);line-height:1.7}
+  /* Agents callout */
+  .agents-callout{display:flex;gap:28px;padding:28px 32px;background:linear-gradient(135deg,#F0F7FF,#E8F2FF);border:1px solid rgba(10,122,255,.15);border-radius:var(--radius-sm);margin-bottom:32px;align-items:flex-start}.agents-left{display:flex;flex-direction:column;align-items:center;flex-shrink:0;min-width:72px}.agents-num{font-family:'Playfair Display',Georgia,serif;font-size:48px;font-weight:800;color:var(--brand);line-height:1}.agents-num span{font-size:28px}.agents-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--brand);opacity:.6;text-align:center;margin-top:4px}.agents-body h4{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:8px}.agents-body p{font-size:13.5px;color:var(--ink-muted);line-height:1.7}.agents-body em{font-style:normal;color:var(--brand);font-weight:500}
+  /* Scope */
+  .scope-list{display:grid;gap:16px}.scope-item{display:flex;gap:20px;padding:24px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm)}.scope-num{font-size:18px;font-weight:800;color:var(--brand);opacity:.5;flex-shrink:0;padding-top:2px}.scope-item h4{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:4px}.scope-item p{font-size:13.5px;color:var(--ink-muted);line-height:1.65}
+  /* Tech */
+  .tech-list{display:grid;gap:12px}.tech-item{display:flex;gap:16px;padding:20px 24px;background:var(--cream);border-radius:var(--radius-xs);align-items:flex-start}.tech-arrow{font-size:16px;color:var(--brand);font-weight:700;flex-shrink:0;padding-top:1px}.tech-item h4{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:4px}.tech-item p{font-size:13.5px;color:var(--ink-muted);line-height:1.65}
+  /* Guarantee */
+  .guarantee-section{padding:80px 24px;background:var(--cream)}.guarantee-wrap{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:60px}.guarantee-card{background:linear-gradient(165deg,#1A1A30,#12121F,#0D0D18);border-radius:16px;padding:52px 48px;max-width:460px;width:100%;position:relative;overflow:hidden;flex-shrink:0}.guarantee-card .section-tag{color:var(--green);margin-bottom:20px;position:relative;z-index:1}.guarantee-card .section-tag::before{background:var(--green)}.guarantee-card h2{color:var(--white);position:relative;z-index:1;font-size:clamp(30px,4.5vw,44px);line-height:1.08;letter-spacing:-1.2px}.guarantee-card .g-desc{font-size:14.5px;color:rgba(255,255,255,.38);line-height:1.75;margin:18px 0 32px;position:relative;z-index:1}.g-items{display:flex;flex-direction:column;gap:10px;position:relative;z-index:1}.g-item{display:flex;gap:14px;padding:16px 18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);border-radius:10px;align-items:flex-start}.g-item-icon{width:30px;height:30px;border-radius:50%;border:1.5px solid rgba(201,168,76,.45);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--gold)}.g-item-icon svg{width:13px;height:13px}.g-item h4{font-size:14px;font-weight:700;color:var(--white);margin-bottom:3px}.g-item p{font-size:13px;color:rgba(255,255,255,.35);line-height:1.55}.guarantee-shield{display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0}.shield-svg{width:200px;height:220px;margin-bottom:24px}.g-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:3px;color:var(--ink-muted);text-align:center}.g-val{font-family:'Playfair Display',Georgia,serif;font-size:17px;font-style:italic;color:var(--ink-2);text-align:center;margin-top:4px}
+  /* Pricing */
+  .pricing-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.pricing-card{padding:32px 28px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);transition:box-shadow .25s}.pricing-card:hover{box-shadow:var(--shadow-md)}.pricing-card.highlight{background:linear-gradient(135deg,#F0F7FF,#E8F2FF);border-color:rgba(10,122,255,.2)}.pricing-label{font-size:12px;font-weight:600;color:var(--ink-muted);margin-bottom:16px}.pricing-label.blue{color:var(--brand)}.pricing-val{font-size:clamp(28px,5vw,38px);font-weight:800;color:var(--ink);font-family:'Playfair Display',serif;margin-bottom:4px}.pricing-val span{font-size:14px;font-weight:500;color:var(--ink-light)}.pricing-note{font-size:13px;color:var(--ink-muted);line-height:1.65;margin-top:12px}
+  /* Timeline */
+  .timeline{display:grid;gap:0}.tl-item{display:flex;gap:20px;padding:24px 0;border-bottom:1px solid var(--border)}.tl-item:last-child{border-bottom:none}.tl-badge{min-width:56px;height:56px;border-radius:var(--radius-sm);background:rgba(10,122,255,.05);color:var(--brand);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10px;font-weight:700;text-transform:uppercase;flex-shrink:0}.tl-badge strong{font-size:14px}.tl-content h4{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:4px}.tl-phase{font-size:11px;font-weight:600;color:var(--brand);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}.tl-content p{font-size:13.5px;color:var(--ink-muted);line-height:1.6}
+  /* Stats */
+  .stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:40px 0}.stat-card{text-align:center;padding:28px 16px;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm)}.stat-val{font-size:42px;font-weight:800;color:var(--ink);font-family:'Playfair Display',serif;line-height:1}.stat-val span{color:var(--brand);font-size:22px}.stat-lbl{font-size:12px;color:var(--ink-muted);margin-top:8px}.client-tags-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--ink-light);margin-bottom:14px}.client-tags{display:flex;flex-wrap:wrap;gap:8px}.client-tag{padding:8px 18px;background:var(--cream);border:1px solid var(--border);border-radius:40px;font-size:13px;font-weight:500;color:var(--ink-2)}
+  /* Resp */
+  .resp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.resp-card{padding:28px 24px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--white)}.resp-card h3{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:16px}.resp-line{font-size:14px;color:var(--ink-muted);line-height:1.65;padding:8px 0;border-bottom:1px solid var(--border-light)}.resp-line:last-child{border-bottom:none}
+  /* Steps */
+  .steps-list{display:grid;gap:12px}.step-card{display:flex;gap:16px;padding:20px 24px;background:var(--cream);border:1px solid var(--border);border-radius:var(--radius-sm);align-items:flex-start}.step-icon{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:14px}.step-icon.blue{background:rgba(10,122,255,.08);color:var(--brand)}.step-icon.green{background:rgba(0,196,140,.08);color:var(--green)}.step-title{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:3px}.step-desc{font-size:13px;color:var(--ink-muted);line-height:1.6}.reminder{margin-top:28px;padding:18px 24px;background:var(--green-bg);border:1px solid rgba(0,196,140,.12);border-radius:var(--radius-xs);font-size:14px;color:var(--ink-muted);line-height:1.65}.reminder strong{color:var(--ink)}
+  /* CTA */
+  .cta-section{padding:80px 24px;background:linear-gradient(160deg,#07070D,#0E1028,#0A0A1A);color:var(--white);position:relative;overflow:hidden;text-align:center}.cta-section::before{content:'';position:absolute;top:-30%;left:50%;transform:translateX(-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(10,122,255,.08) 0%,transparent 65%);pointer-events:none}.cta-inner{max-width:600px;margin:0 auto;position:relative;z-index:1}.cta-pre{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:2px;color:rgba(255,255,255,.3);margin-bottom:16px}.cta-section h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(24px,5vw,40px);font-weight:800;color:var(--white);letter-spacing:-1px;line-height:1.12;margin-bottom:16px}.cta-section h2 em{font-style:italic;color:rgba(255,255,255,.6)}.cta-desc{font-size:15px;color:rgba(255,255,255,.4);line-height:1.7;margin-bottom:40px}.cta-contact{display:flex;flex-direction:column;align-items:center;gap:4px;margin-bottom:8px}.cta-name{font-size:17px;font-weight:700;color:var(--white)}.cta-role{font-size:13px;color:rgba(255,255,255,.4)}.cta-links{display:flex;justify-content:center;gap:24px;margin-top:16px}.cta-link{display:flex;flex-direction:column;align-items:center;gap:2px}.cta-link-val{font-size:13px;font-weight:600;color:var(--brand-light)}.cta-link-label{font-size:10px;color:rgba(255,255,255,.25);text-transform:uppercase;letter-spacing:1px}.footer{padding:24px;text-align:center;font-size:11px;color:rgba(255,255,255,.2);background:var(--dark);border-top:1px solid rgba(255,255,255,.04)}
+  @media(max-width:768px){.hero{padding:56px 20px 48px;min-height:auto}.hero-meta{grid-template-columns:repeat(2,1fr);gap:16px}.pillars{grid-template-columns:1fr}.agents-callout{flex-direction:column;gap:16px}.guarantee-wrap{flex-direction:column;gap:40px}.guarantee-card{max-width:100%;padding:40px 28px}.shield-svg{width:160px;height:176px}.pricing-grid{grid-template-columns:1fr}.stats-row{grid-template-columns:1fr}.resp-grid{grid-template-columns:1fr}.section{padding:56px 18px}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero"><div class="hero-inner">
+  <div class="hero-confidential"><div class="hero-confidential-dot"></div> Proposta Comercial Confidencial</div>
+  <div class="hero-logo">Aw<span>sales</span></div>
+  <h1>Autonomous Service Builder para a <em>Escola de Ultrassom.</em></h1>
+  <p class="hero-sub">De Software-as-a-Service para Service-as-a-Software. O mercado técnico de ultrassonografistas exige atenção personalizada que o time comercial não consegue escalar. A Awsales entrega essa inteligência — de forma autônoma, conversacional e com garantia de resultado.</p>
+  <div class="hero-meta">
+    <div class="hero-meta-item"><span class="hero-meta-label">Preparado para</span><span class="hero-meta-value" contenteditable="true">Alessandro Mazaroto</span></div>
+    <div class="hero-meta-item"><span class="hero-meta-label">Data</span><span class="hero-meta-value" contenteditable="true">7 de Maio, 2026</span></div>
+    <div class="hero-meta-item"><span class="hero-meta-label">Validade</span><span class="hero-meta-value" contenteditable="true">30 dias</span></div>
+    <div class="hero-meta-item"><span class="hero-meta-label">Responsável</span><span class="hero-meta-value" contenteditable="true">Arthur Betônico</span></div>
+  </div>
+</div></section>
+
+<!-- REVENUE LEAKAGE -->
+<section class="section"><div class="inner">
+  <div class="section-tag red">Diagnóstico · Revenue Leakage</div>
+  <h2>Onde a Escola de Ultrassom está <em>deixando dinheiro na mesa.</em></h2>
+  <p class="section-desc">Alessandro foi direto na call: o problema não é volume de leads. É a falta de atenção personalizada e inteligente para um público técnico que precisa de abordagem específica para converter.</p>
+
+  <div class="leakage-items">
+
+    <div class="leakage-item">
+      <div class="leak-problem">
+        <div class="leak-left"><div class="leak-icon">↓</div><div class="leak-tag">CHECKOUT</div></div>
+        <div class="leak-body">
+          <h4>Leads preenchem o formulário pré-checkout e somem</h4>
+          <p class="leak-scenario">O fluxo atual trata leads que preenchem o formulário mas não concluem a compra como leads frios — o time os aborda dois minutos depois, mas sem inteligência conversacional para entender o real motivo do abandono e conduzi-los ao fechamento.</p>
+          <div class="leak-impact">⚠ Leads que demonstraram intenção real de compra abandonam sem uma abordagem personalizada que investigue e resolva a objeção específica.</div>
+        </div>
+      </div>
+      <div class="leak-resolve">
+        <div class="leak-resolve-icon">✓</div>
+        <div class="leak-resolve-body">
+          <strong>Como a Awsales resolve</strong>
+          <p>O Recovery Agent entra na conversa de forma consultiva, entende o contexto do ultrassonografista, mapeia a objeção real (preço, dúvida sobre conteúdo, timing) e conduz o fechamento de forma autônoma — inclusive com One Click Buy direto no WhatsApp, sem o lead precisar voltar ao checkout.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="leakage-item">
+      <div class="leak-problem">
+        <div class="leak-left"><div class="leak-icon">↓</div><div class="leak-tag">ATENÇÃO</div></div>
+        <div class="leak-body">
+          <h4>Time comercial sem capacidade de dar atenção personalizada</h4>
+          <p class="leak-scenario">Com 2.000 a 5.000 leads num mercado técnico, o time de dois vendedores não consegue dar a atenção individualizada que o público de ultrassonografistas exige. Leads que precisam de um contato mais aprofundado sobre as áreas cobertas pela assinatura ficam sem resposta adequada.</p>
+          <div class="leak-impact">⚠ Muito dinheiro na mesa — Alessandro confirmou. A limitação não é o produto. É a escala da atenção.</div>
+        </div>
+      </div>
+      <div class="leak-resolve">
+        <div class="leak-resolve-icon">✓</div>
+        <div class="leak-resolve-body">
+          <strong>Como a Awsales resolve</strong>
+          <p>O agente é treinado com a base de conhecimento técnica da Escola — todas as áreas do ultrassom, entregáveis, diferenciais da assinatura e objeções do público médico. Conduz conversas personalizadas em escala, sem limitar a atenção ao número de vendedores disponíveis.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="leakage-item">
+      <div class="leak-problem">
+        <div class="leak-left"><div class="leak-icon">↓</div><div class="leak-tag">ESCALA</div></div>
+        <div class="leak-body">
+          <h4>Meta-aprendizado não iniciado para o pico do 2º semestre</h4>
+          <p class="leak-scenario">A escola planeja escalar o volume de leads no segundo semestre com novos produtos no perpétuo. Quanto mais tarde o agente começar a aprender com o comportamento real dos leads, menos calibrado ele estará no momento de maior demanda.</p>
+          <div class="leak-impact">⚠ Cada semana sem o meta-aprendizado ativo é uma semana de dados e padrões de conversão que o agente não vai ter quando o volume escalar.</div>
+        </div>
+      </div>
+      <div class="leak-resolve">
+        <div class="leak-resolve-icon">✓</div>
+        <div class="leak-resolve-body">
+          <strong>Como a Awsales resolve</strong>
+          <p>Iniciamos agora com a campanha de recuperação do perpétuo — volume menor, aprendizado real. O Optimization Brain absorve padrões de objeção, perfis de lead e argumentos que convertem. Quando o volume escalar no 2º semestre, o agente já estará em sua melhor performance.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div></section>
+
+<!-- TECNOLOGIA -->
+<section class="section section-alt"><div class="inner">
+  <div class="section-tag gold">Tecnologia Proprietária</div>
+  <h2>Três pilares da plataforma <em>AURA.</em></h2>
+  <p class="section-desc">Construída para produtos de alto valor com público técnico — base de conhecimento específica para ultrassonografistas, Spin Selling para assinatura anual e One Click Buy para fechamento direto no WhatsApp.</p>
+  <div class="pillars">
+    <div class="pillar"><div class="pillar-num">01</div><h3>Agent Builder</h3><div class="pillar-sub">Construtor</div><p>Base de conhecimento construída a partir da página de vendas, VSL e histórico de conversas do WhatsApp — dividida em base de playbook (processo de vendas e objeções do público médico) e base de produto (Q&A técnico sobre as áreas do ultrassom e entregáveis da assinatura).</p></div>
+    <div class="pillar"><div class="pillar-num">02</div><h3>Execution Engine</h3><div class="pillar-sub">Motor</div><p>Integração com Go High Level (CRM de destino) com suporte à migração do C-Flux. One Click Buy integrado: o lead conclui a compra direto no WhatsApp, sem voltar ao checkout — eliminando o principal ponto de abandono do funil atual.</p></div>
+    <div class="pillar"><div class="pillar-num">03</div><h3>Optimization Brain</h3><div class="pillar-sub">Cérebro · Maior Diferencial</div><p>Reinforced Middle Learning: o agente absorve o aprendizado das conversas em tempo real e otimiza continuamente os argumentos que mais convertem para o público de ultrassonografistas. Dashboards de ROI, faturamento bruto, custo por lead e funil de conversão com comparativo de campanhas em A/B.</p></div>
+  </div>
+</div></section>
+
+<!-- ESCOPO -->
+<section class="section"><div class="inner">
+  <div class="section-tag">Escopo da Solução</div>
+  <h2>Três agentes para o perpétuo da <em>Escola de Ultrassom.</em></h2>
+  <p class="section-desc">Início com a campanha de recuperação de vendas — o MVP que valida o desempenho antes de escalar para o volume maior do 2º semestre.</p>
+  <div class="agents-callout">
+    <div class="agents-left"><div class="agents-num">50<span>+</span></div><div class="agents-label">agentes disponíveis</div></div>
+    <div class="agents-body"><h4>Os 3 agentes abaixo são o ponto de entrada — não o limite.</h4><p>A Awsales possui mais de 50 agentes validados para ramp-up: <em>Concierge de Lançamento, Onboarding de Compra Aprovada, Reativação de Base, Renovação de Assinatura, Upsell de Mentoria</em> e outros — todos prontos para quando o perpétuo escalar.</p></div>
+  </div>
+  <div class="scope-list">
+    <div class="scope-item"><div class="scope-num">1.</div><div><h4>Recovery Agent (Abandono de Checkout)</h4><p>Aborda de forma conversacional e autônoma os leads que preencheram o formulário pré-checkout mas não concluíram a compra. Conduz a qualificação técnica, entende a objeção real do ultrassonografista, quebra com argumentos específicos da base de conhecimento e fecha com One Click Buy direto no WhatsApp — sem o lead precisar voltar ao site.</p></div></div>
+    <div class="scope-item"><div class="scope-num">2.</div><div><h4>Aniquilador de Objeção (Leads Aquecidos)</h4><p>Especializado em leads que demonstraram interesse mas travaram em objeções de preço, timing ou dúvidas técnicas sobre o conteúdo da assinatura. Usa Spin Selling para amplificar as consequências de não evoluir na carreira em ultrassom e ancorar urgência com motivo concreto — sem aceitar "vou pensar" sem investigar.</p></div></div>
+    <div class="scope-item"><div class="scope-num">3.</div><div><h4>Smart Follow-up Agent (Cadência Inteligente)</h4><p>Cria cadências de follow-up personalizadas por perfil de lead — médico generalista, residente, especialista em busca de complementação. Nenhum lead fica sem toque estruturado. O agente raciocina sobre o ponto de parada de cada conversa e gera o próximo toque mais relevante para aquele perfil.</p></div></div>
+  </div>
+</div></section>
+
+<!-- ENTREGA TÉCNICA -->
+<section class="section section-alt"><div class="inner">
+  <div class="section-tag">Entrega Técnica</div>
+  <h2>O que está incluso na <em>implantação.</em></h2>
+  <p class="section-desc">Onboarding na segunda-feira com André — diagnóstico aprofundado do funil e definição dos insumos. Go-Live em até 14 dias.</p>
+  <div class="tech-list">
+    <div class="tech-item"><div class="tech-arrow">→</div><div><h4>Construção da Base de Conhecimento Técnica</h4><p>Ingestão da página de vendas, VSL, materiais da assinatura e histórico de conversas do WhatsApp. Base dividida em playbook de vendas (objeções do público médico, argumentos de conversão) e base técnica de produto (áreas do ultrassom, entregáveis, diferenciais da assinatura anual).</p></div></div>
+    <div class="tech-item"><div class="tech-arrow">→</div><div><h4>Integração com Go High Level + Suporte à Migração</h4><p>Conexão com o Go High Level (CRM de destino) com suporte ativo à migração do C-Flux — inclusive para dados retroativos na primeira semana do próximo mês. A Awsales garante que a IA e o CRM entrem em produção sincronizados.</p></div></div>
+    <div class="tech-item"><div class="tech-arrow">→</div><div><h4>One Click Buy — Fechamento via WhatsApp</h4><p>Funcionalidade que permite ao lead concluir a compra da assinatura diretamente no WhatsApp, sem sair para o checkout — usando dados de cartão armazenados. Elimina o principal ponto de abandono do funil atual e aumenta a taxa de conversão no fechamento.</p></div></div>
+    <div class="tech-item"><div class="tech-arrow">→</div><div><h4>Dashboards de Performance e Teste A/B</h4><p>Acompanhamento em tempo real de faturamento bruto, ROI, margem e custo por lead. Comparativo entre campanhas e agentes para otimização contínua — base de dados que alimenta o meta-aprendizado e reduz o custo por conversa ao longo do tempo.</p></div></div>
+  </div>
+</div></section>
+
+<!-- GARANTIA -->
+<section class="guarantee-section"><div class="guarantee-wrap">
+  <div class="guarantee-card">
+    <div class="section-tag green">Risco Zero</div>
+    <h2>Money-Back<br>Guarantee.</h2>
+    <p class="g-desc">Teste A/B de 30 dias a partir da ativação. Se a Awsales não superar a eficiência operacional e o ROI do funil atual, vocês ficam isentos de qualquer custo do período.</p>
+    <div class="g-items">
+      <div class="g-item"><div class="g-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div><div><h4>Teste A/B vs. Funil Atual</h4><p>Comparação direta com a campanha de recuperação atual — mesmas métricas, dados auditáveis em tempo real.</p></div></div>
+      <div class="g-item"><div class="g-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div><div><h4>Isenção Total de Custos</h4><p>Se o ROI não for positivo e superior ao baseline em 30 dias, nenhum custo é cobrado pelo período.</p></div></div>
+      <div class="g-item"><div class="g-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div><div><h4>Compromisso Contratual</h4><p>Garantia formalizada em contrato com KPIs de baseline definidos no onboarding de segunda-feira.</p></div></div>
+    </div>
+  </div>
+  <div class="guarantee-shield">
+    <svg class="shield-svg" viewBox="0 0 200 230" fill="none" xmlns="http://www.w3.org/2000/svg"><polygon points="100,12 175,48 175,155 100,195 25,155 25,48" fill="none" stroke="#C0B8A0" stroke-width=".7" opacity=".3"/><circle cx="24" cy="120" r="3" fill="#90A8C0" opacity=".5"/><circle cx="176" cy="100" r="3" fill="#90A8C0" opacity=".5"/><circle cx="100" cy="192" r="2.5" fill="#90A8C0" opacity=".35"/><path d="M100,38 C100,38 158,56 166,60 C166,118 157,162 100,190 C43,162 34,118 34,60 C42,56 100,38 100,38Z" fill="url(#sg1)" stroke="#B8A870" stroke-width="1" opacity=".85"/><path d="M100,50 C100,50 148,65 155,68 C155,118 147,155 100,180 C53,155 45,118 45,68 C52,65 100,50 100,50Z" fill="url(#sg2)" opacity=".4"/><ellipse cx="100" cy="108" rx="30" ry="34" fill="url(#sg3)" opacity=".5"/><circle cx="100" cy="104" r="24" fill="#00C48C" opacity=".12"/><circle cx="100" cy="104" r="16" fill="#00C48C" opacity=".2"/><polyline points="91,104 97,111 111,96" fill="none" stroke="#00C48C" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><defs><radialGradient id="sg1" cx="50%" cy="35%" r="65%"><stop offset="0%" stop-color="#EDE8D4"/><stop offset="100%" stop-color="#C8C0A8"/></radialGradient><radialGradient id="sg2" cx="50%" cy="38%" r="55%"><stop offset="0%" stop-color="#F5F0E0" stop-opacity=".6"/><stop offset="100%" stop-color="#D8D0BC" stop-opacity="0"/></radialGradient><radialGradient id="sg3" cx="50%" cy="45%" r="50%"><stop offset="0%" stop-color="#E0DCC8" stop-opacity=".8"/><stop offset="100%" stop-color="#D0C8B0" stop-opacity="0"/></radialGradient></defs></svg>
+    <div class="g-label">GARANTIA CONTRATUAL</div>
+    <div class="g-val">30 dias · ROI positivo garantido</div>
+  </div>
+</div></section>
+
+<!-- INVESTIMENTO -->
+<section class="section"><div class="inner">
+  <div class="section-tag">Investimento</div>
+  <h2>Modelo simples: mensalidade fixa <em>e variável por uso.</em></h2>
+  <p class="section-desc">Sem taxa de setup. A Escola de Ultrassom paga apenas a mensalidade e o variável proporcional ao volume de leads trabalhados — o custo cresce com o resultado, não antes dele.</p>
+  <div class="pricing-grid">
+    <div class="pricing-card highlight">
+      <div class="pricing-label blue">Mensalidade Fixa</div>
+      <div class="pricing-val">R$ 2.497,98 <span>/mês</span></div>
+      <p class="pricing-note">Inclui os 3 agentes, Account Manager dedicado (André), equipe de engenharia, manutenção, otimização contínua, suporte à migração do CRM para Go High Level e todos os dashboards de performance. Sem taxa de setup — a Awsales investe junto no resultado.</p>
+    </div>
+    <div class="pricing-card">
+      <div class="pricing-label">Custo Variável · Por Utilização</div>
+      <div class="pricing-val">Por lead <span>processado</span></div>
+      <p class="pricing-note">Composto por tokens LLM (Claude, Gemini, Grok), disparos Meta API e banco de dados para meta-aprendizado. O custo exato por lead será detalhado na previsão de custos do onboarding de segunda-feira — proporcional ao volume e decrescente conforme a IA se otimiza.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- CRONOGRAMA -->
+<section class="section section-alt"><div class="inner">
+  <div class="section-tag">Cronograma</div>
+  <h2>Onboarding na segunda, <em>Go-Live em 14 dias.</em></h2>
+  <p class="section-desc">Alessandro quer fechar ainda hoje para garantir o início na semana que vem — o cronograma viabiliza isso.</p>
+  <div class="timeline">
+    <div class="tl-item"><div class="tl-badge"><span>Hoje</span><strong>✓</strong></div><div class="tl-content"><div class="tl-phase">Hoje — Fechamento</div><h4>Assinatura do Contrato + NDA</h4><p>Alessandro gera e assina o NDA para troca de dados. Contrato de parceria formalizado com os KPIs de baseline definidos. Envio dos insumos iniciais (página de vendas, VSL, histórico de conversas).</p></div></div>
+    <div class="tl-item"><div class="tl-badge"><span>Fase</span><strong>1</strong></div><div class="tl-content"><div class="tl-phase">Segunda-feira — Onboarding</div><h4>Diagnóstico Aprofundado com André</h4><p>Reunião de onboarding com André (Account Manager) para mapeamento completo do funil, definição dos insumos necessários e alinhamento dos KPIs de garantia contratual.</p></div></div>
+    <div class="tl-item"><div class="tl-badge"><span>Fase</span><strong>2</strong></div><div class="tl-content"><div class="tl-phase">Dias 2 a 10</div><h4>Construção dos Agentes e Integração</h4><p>Desenvolvimento dos 3 agentes com base de conhecimento técnica da Escola, integração com Go High Level, configuração do One Click Buy e previsão detalhada de custos variáveis.</p></div></div>
+    <div class="tl-item"><div class="tl-badge"><span>Fase</span><strong>3</strong></div><div class="tl-content"><div class="tl-phase">Dias 11 a 14</div><h4>Validação e Go-Live</h4><p>Testes de jornada completa (checkout abandonado → recuperação → One Click Buy), aprovação de templates Meta e entrada em produção. Teste A/B iniciado com comparativo vs. funil atual.</p></div></div>
+  </div>
+</div></section>
+
+<!-- TRACK RECORD -->
+<section class="section"><div class="inner">
+  <div class="section-tag">Track Record</div>
+  <h2>Resultados comprovados <em>em infoprodutos e educação.</em></h2>
+  <p class="section-desc">O case mais próximo do contexto da Escola de Ultrassom é o G4 Educação — recuperação de leads aquecidos com Aniquilador de Objeção para produtos de alto valor.</p>
+  <div class="stats-row">
+    <div class="stat-card"><div class="stat-val">R$2M</div><div class="stat-lbl">recuperados em 12 dias — G4 Educação</div></div>
+    <div class="stat-card"><div class="stat-val">6<span>x</span></div><div class="stat-lbl">mais conversão vs. funil médio de mercado</div></div>
+    <div class="stat-card"><div class="stat-val">14<span>d</span></div><div class="stat-lbl">para Go-Live</div></div>
+  </div>
+  <div class="client-tags-label">Clientes que confiam na Awsales</div>
+  <div class="client-tags">
+    <span class="client-tag">G4 Educação</span><span class="client-tag">Grupo Vitru (Unicesumar)</span><span class="client-tag">Pablo Marçal</span><span class="client-tag">Betina Dantas</span><span class="client-tag">Wendel Carvalho</span><span class="client-tag">iFood</span>
+  </div>
+</div></section>
+
+<!-- RESPONSABILIDADES -->
+<section class="section section-alt"><div class="inner">
+  <div class="section-tag">Responsabilidades</div>
+  <h2>Comprometimento <em>mútuo.</em></h2>
+  <div class="resp-grid">
+    <div class="resp-card"><h3>Awsales</h3>
+      <div class="resp-line">Construção dos 3 agentes + base de conhecimento técnica da Escola</div>
+      <div class="resp-line">Integração com Go High Level + suporte à migração do C-Flux</div>
+      <div class="resp-line">Configuração do One Click Buy para fechamento via WhatsApp</div>
+      <div class="resp-line">Account Manager André dedicado + dashboards de ROI em tempo real</div>
+      <div class="resp-line">Previsão detalhada de custos variáveis no onboarding de segunda</div>
+    </div>
+    <div class="resp-card"><h3>Escola de Ultrassom</h3>
+      <div class="resp-line">Assinar o NDA para viabilizar a troca de dados</div>
+      <div class="resp-line">Fornecer página de vendas, VSL e histórico de conversas do WhatsApp</div>
+      <div class="resp-line">Fornecer acesso ao Go High Level e C-Flux para integração</div>
+      <div class="resp-line">Disponibilizar número WhatsApp para ativação da API Oficial</div>
+      <div class="resp-line">Participar do onboarding de segunda com André para diagnóstico do funil</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- PRÓXIMOS PASSOS -->
+<section class="section"><div class="inner">
+  <div class="section-tag green">Próximos Passos</div>
+  <h2>Fechar hoje, <em>onboarding na segunda.</em></h2>
+  <div class="steps-list">
+    <div class="step-card"><div class="step-icon blue">▶</div><div><div class="step-title">Alessandro assina o NDA e o contrato hoje</div><div class="step-desc">NDA para troca de dados + contrato de parceria formalizado ainda hoje para garantir o início do onboarding na segunda-feira.</div></div></div>
+    <div class="step-card"><div class="step-icon blue">▶</div><div><div class="step-title">Onboarding na segunda com André</div><div class="step-desc">Diagnóstico aprofundado do funil, definição dos insumos, alinhamento dos KPIs de baseline e previsão detalhada de custos variáveis.</div></div></div>
+    <div class="step-card"><div class="step-icon green">✓</div><div><div class="step-title">Go-Live em 14 dias + meta-aprendizado iniciado</div><div class="step-desc">3 agentes em produção, teste A/B ativo e meta-aprendizado alimentado com leads reais — pronto para escalar no 2º semestre.</div></div></step-card>
+  </div>
+  <div class="reminder">Lembrete: se a Awsales não superar a eficiência operacional do funil atual em 30 dias, <strong>nenhum custo é cobrado</strong>. O risco é todo nosso.</div>
+</div></section>
+
+<!-- CTA -->
+<section class="cta-section"><div class="cta-inner">
+  <div class="cta-pre">Awsales · Service-as-a-Software</div>
+  <h2>O mercado técnico exige <em>inteligência personalizada.</em></h2>
+  <p class="cta-desc">Dois vendedores não conseguem escalar a atenção que 5.000 ultrassonografistas merecem. A Awsales sim — ou não cobra.</p>
+  <div class="cta-contact"><div class="cta-name" contenteditable="true">Arthur Betônico</div><div class="cta-role">Head of Sales · Awsales</div></div>
+  <div class="cta-links">
+    <div class="cta-link"><div class="cta-link-val" contenteditable="true">arthur@awsales.io</div><div class="cta-link-label">E-mail</div></div>
+    <div class="cta-link"><div class="cta-link-val" contenteditable="true">+55 31 99627-6090</div><div class="cta-link-label">WhatsApp</div></div>
+  </div>
+</div></section>
+<div class="footer">© 2026 Awsales by Aswork. Documento confidencial.</div>
+</body>
+</html>
